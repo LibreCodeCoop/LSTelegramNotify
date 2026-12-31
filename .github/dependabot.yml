@@ -7,7 +7,12 @@ multi-ecosystem-groups:
 
 updates:
   - package-ecosystem: "composer"
-    directory: "/"
+    directories:
+      - /
+      - /tests/Integration
+      - /vendor-bin/php-cs-fixer
+      - /vendor-bin/phpunit
+      - /vendor-bin/psalm
     patterns: ["*"]
     multi-ecosystem-group: all-dependencies
     commit-message:
@@ -15,6 +20,13 @@ updates:
 
   - package-ecosystem: "npm"
     directory: "/"
+    patterns: ["*"]
+    multi-ecosystem-group: all-dependencies
+    commit-message:
+      prefix: "chore(deps)"
+
+  - package-ecosystem: github-actions
+    directory: /
     patterns: ["*"]
     multi-ecosystem-group: all-dependencies
     commit-message:
