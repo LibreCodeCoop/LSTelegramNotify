@@ -17,7 +17,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Prepare disposable LimeSurvey stack
         run: |
@@ -31,7 +31,7 @@ jobs:
 
       - name: Upload Behat report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: behat-report
           path: tests/Integration/output/report.xml
