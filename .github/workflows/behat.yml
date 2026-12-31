@@ -34,7 +34,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: behat-report
-          path: tests/Integration/output/report.xml
+          path: tests/Integration/output/
           if-no-files-found: ignore
 
       - name: Print container logs
